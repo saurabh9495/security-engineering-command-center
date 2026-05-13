@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --jira-blue: #0052cc;
+  --jira-bg: #f4f5f7;
+  --jira-text: #172b4d;
+  --jira-border: #dfe1e6;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--jira-bg);
+  color: var(--jira-text);
+}

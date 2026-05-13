@@ -1,0 +1,15 @@
+app:
+  id: ari:cloud:ecosystem::app/d2ae4d27-979a-4139-9c3d-b3c3cea95231
+  runtime:
+    name: nodejs22.x
+modules:
+  jira:globalPage:
+    - key: auth-poc-dashboard
+      resource: main
+      title: Auth POC Security
+      route: auth-poc
+resources:
+  - key: main
+    path: dist
+permissions:
+  scopes: []
